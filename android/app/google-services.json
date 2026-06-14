@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "215830018994",
+    "project_id": "ezsharing-c0c83",
+    "storage_bucket": "ezsharing-c0c83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215830018994:android:aa8a586bc2106212c842ab",
+        "android_client_info": {
+          "package_name": "com.ezsharing.community"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTo8lFidWylqQ6twvtWgbeuiqqmJ6J9w8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
